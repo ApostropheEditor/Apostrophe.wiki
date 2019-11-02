@@ -1,3 +1,9 @@
+### - Why I can't see my language on the spellcheking menu?
+
+You may have a partial install of the Gnome Platform Locales SDK. Try to run
+
+`flatpak install --reinstall flathub org.Gnome.Platform.Locale//3.34`
+
 ### - I don't want the headerbar to hide while I'm typing
 
 If you installed uberwriter through Flathub, edit
